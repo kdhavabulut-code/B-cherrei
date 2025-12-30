@@ -1,0 +1,14 @@
+C:\Users\milutz\source\repos\SEGL\Bücherrei\bin\Debug\net8.0\Bücherrei.exe
+C:\Users\milutz\source\repos\SEGL\Bücherrei\bin\Debug\net8.0\Bücherrei.deps.json
+C:\Users\milutz\source\repos\SEGL\Bücherrei\bin\Debug\net8.0\Bücherrei.runtimeconfig.json
+C:\Users\milutz\source\repos\SEGL\Bücherrei\bin\Debug\net8.0\Bücherrei.dll
+C:\Users\milutz\source\repos\SEGL\Bücherrei\bin\Debug\net8.0\Bücherrei.pdb
+C:\Users\milutz\source\repos\SEGL\Bücherrei\obj\Debug\net8.0\Bücherrei.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\milutz\source\repos\SEGL\Bücherrei\obj\Debug\net8.0\Bücherrei.AssemblyInfoInputs.cache
+C:\Users\milutz\source\repos\SEGL\Bücherrei\obj\Debug\net8.0\Bücherrei.AssemblyInfo.cs
+C:\Users\milutz\source\repos\SEGL\Bücherrei\obj\Debug\net8.0\Bücherrei.csproj.CoreCompileInputs.cache
+C:\Users\milutz\source\repos\SEGL\Bücherrei\obj\Debug\net8.0\Bücherrei.dll
+C:\Users\milutz\source\repos\SEGL\Bücherrei\obj\Debug\net8.0\refint\Bücherrei.dll
+C:\Users\milutz\source\repos\SEGL\Bücherrei\obj\Debug\net8.0\Bücherrei.pdb
+C:\Users\milutz\source\repos\SEGL\Bücherrei\obj\Debug\net8.0\Bücherrei.genruntimeconfig.cache
+C:\Users\milutz\source\repos\SEGL\Bücherrei\obj\Debug\net8.0\ref\Bücherrei.dll
